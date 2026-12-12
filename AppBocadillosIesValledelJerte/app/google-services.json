@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1093424323953",
+    "project_id": "app-bocadillos-iesvjp",
+    "storage_bucket": "app-bocadillos-iesvjp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1093424323953:android:e74d2195b4e8bb53002ad0",
+        "android_client_info": {
+          "package_name": "com.example.appfase1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJhubu5JFmluUdjUOe8U0LeC8cfP5JlhY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

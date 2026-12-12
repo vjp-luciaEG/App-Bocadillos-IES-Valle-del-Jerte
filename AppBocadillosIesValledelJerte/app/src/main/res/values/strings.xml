@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">AppBocadillosIesValledelJerte</string>
+    <!-- Navegación -->
+    <string name="inicio_text">Inicio</string>
+    <string name="perfil_text">Perfil</string>
+    <string name="admin_text">Administración</string>
+    <string name="cerrar_sesion_desc">Cerrar sesión</string>
+
+    <!-- Login y registro -->
+    <string name="logo_desc">Logo de la aplicación</string>
+    <string name="login_titulo">Iniciar sesión</string>
+    <string name="registro_titulo">Crear cuenta</string>
+    <string name="label_nombre">Nombre</string>
+    <string name="label_email">Correo electrónico</string>
+    <string name="label_password">Contraseña</string>
+    <string name="label_repetir_password">Repetir contraseña</string>
+    <string name="boton_entrar">Entrar</string>
+    <string name="boton_registrar">Registrarme</string>
+    <string name="sin_cuenta">¿No tienes cuenta? Regístrate</string>
+    <string name="con_cuenta">¿Ya tienes cuenta? Inicia sesión</string>
+
+    <!-- Inicio -->
+    <string name="bienvenida_usuario">¡Bienvenido, %1$s!</string>
+    <string name="rol_etiqueta">Rol: %1$s</string>
+    <string name="rol_admin">Administrador</string>
+    <string name="rol_usuario">Usuario</string>
+
+    <!-- Perfil -->
+    <string name="perfil_datos">Mis datos</string>
+    <string name="guardar_cambios">Guardar cambios</string>
+    <string name="cambiar_password_titulo">Cambiar contraseña</string>
+    <string name="password_actual">Contraseña actual</string>
+    <string name="password_nueva">Nueva contraseña</string>
+    <string name="boton_cambiar_password">Cambiar contraseña</string>
+
+    <!-- Administración -->
+    <string name="admin_titulo">Usuarios registrados</string>
+    <string name="tu_cuenta">(tú)</string>
+    <string name="eliminar_desc">Eliminar usuario</string>
+    <string name="dialogo_titulo">Eliminar usuario</string>
+    <string name="dialogo_texto">¿Seguro que quieres eliminar a %1$s? Esta acción no se puede deshacer.</string>
+    <string name="confirmar_eliminar">Eliminar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="sin_permisos">No tienes permisos para acceder a esta pantalla</string>
+
+    <!-- Mensajes correctos -->
+    <string name="msg_registro_ok">Cuenta creada correctamente</string>
+    <string name="msg_nombre_actualizado">Datos actualizados correctamente</string>
+    <string name="msg_password_actualizada">Contraseña actualizada correctamente</string>
+    <string name="msg_usuario_eliminado">Usuario eliminado correctamente</string>
+
+    <!-- Errores -->
+    <string name="error_nombre_vacio">Por favor, introduzca su nombre</string>
+    <string name="error_email_vacio">Por favor, introduzca su correo electrónico</string>
+    <string name="error_email_formato">El formato del correo electrónico no es válido</string>
+    <string name="error_password_vacio">Por favor, introduzca la contraseña</string>
+    <string name="error_password_corta">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="error_password_no_coincide">Las contraseñas no coinciden</string>
+    <string name="error_email_duplicado">Ya existe una cuenta con ese correo electrónico</string>
+    <string name="error_password_debil">La contraseña es demasiado débil</string>
+    <string name="error_credenciales">Correo o contraseña incorrectos</string>
+    <string name="error_password_actual">La contraseña actual no es correcta</string>
+    <string name="error_cuenta_eliminada">Esta cuenta ha sido eliminada por un administrador</string>
+    <string name="error_autoborrado">No puedes eliminar tu propia cuenta</string>
+    <string name="error_red">Sin conexión. Inténtalo de nuevo</string>
+    <string name="error_generico">Ha ocurrido un error. Inténtalo de nuevo</string>
+</resources>
