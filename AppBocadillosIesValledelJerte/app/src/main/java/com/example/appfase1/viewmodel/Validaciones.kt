@@ -15,7 +15,9 @@ object Validaciones {
             R.string.error_email_vacio
         } else if (!Patterns.EMAIL_ADDRESS.matcher(email.trim()).matches()) {
             R.string.error_email_formato
-        } else {
+        } else if (!email.trim().endsWith("@educarex.es", ignoreCase = true)) {
+            R.string.error_email_dominio}
+        else {
             null
         }
     }

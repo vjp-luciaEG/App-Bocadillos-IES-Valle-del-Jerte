@@ -16,6 +16,7 @@
     <string name="label_repetir_password">Repetir contraseña</string>
     <string name="boton_entrar">Entrar</string>
     <string name="boton_registrar">Registrarme</string>
+    <string name="error_email_dominio">Debes usar tu correo @educarex.es</string>
     <string name="sin_cuenta">¿No tienes cuenta? Regístrate</string>
     <string name="con_cuenta">¿Ya tienes cuenta? Inicia sesión</string>
 
