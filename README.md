@@ -63,7 +63,7 @@ Las contraseñas **no** se guardan en Firestore: las gestiona y cifra Firebase A
 ## Puesta en marcha
 
 1. **Clona el repositorio** y abre la carpeta `AppBocadillosIesValledelJerte` con Android Studio.
-2. **Configura Firebase** (si usas tu propio proyecto):
+2. **Configura Firebase** (si usas tu propio proyecto): **Firebase: <https://console.firebase.google.com/project/app-bocadillos-iesvjp/overview>**
    - Crea un proyecto en la [consola de Firebase](https://console.firebase.google.com/).
    - Añade una app Android con el paquete `com.example.appfase1`.
    - Descarga `google-services.json` y colócalo en `app/`.
@@ -101,4 +101,3 @@ La app comprueba el rol en el cliente, pero la seguridad real debe aplicarla Fir
 ## Licencia
 
 Distribuido bajo la licencia **Apache 2.0**. Consulta el archivo [LICENSE](LICENSE).  
-**Firebase: <https://console.firebase.google.com/project/app-bocadillos-iesvjp/overview>**
