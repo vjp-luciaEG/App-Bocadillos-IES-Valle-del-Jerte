@@ -97,7 +97,7 @@ La app comprueba el rol en el cliente, pero la seguridad real debe aplicarla Fir
 |---|---|
 | `Could not find ...firebase-auth-ktx` | Los módulos `-ktx` ya no existen. Usa `firebase-auth` y `firebase-firestore` con el BoM de Firebase. |
 | La app se cierra al abrir con `trying to draw too large bitmap` | La imagen `logo` es demasiado grande. Reduce su tamaño (por ejemplo 512×512) o conviértela a WebP/vector. |
-| `PERMISSION_DENIED` en Firestore | Revisa las reglas y que el documento solo tenga los campos `uid`, `nombre`, `email` y `rol`. |
+| `PERMISSION_DENIED` en Firestore | Revisa las reglas y que el documento solo tenga los campos `uid`, `nombre`, `email @educarex` y `rol`. |
 | Mensaje de reCAPTCHA | Añade las huellas SHA-1/SHA-256 y vuelve a descargar `google-services.json`. |
 
 ## Licencia
